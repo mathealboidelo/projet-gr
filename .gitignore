@@ -1,0 +1,19 @@
+# Node
+backend/node_modules/
+frontend/node_modules/
+
+# Python
+lbc-scraper/venv/
+lbc-scraper/__pycache__/
+lbc-scraper/*.pyc
+
+# Variables d'environnement (ne jamais commit ça !)
+backend/.env
+lbc-scraper/.env
+
+# Vite build
+frontend/dist/
+
+# OS
+.DS_Store
+Thumbs.db
